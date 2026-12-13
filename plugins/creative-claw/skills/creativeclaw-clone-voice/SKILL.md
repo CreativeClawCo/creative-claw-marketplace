@@ -1,9 +1,11 @@
 ---
 name: creativeclaw-clone-voice
-description: Guide recording, private upload, cloning, testing, and reuse of a consented personal voice with Cartesia or ElevenLabs. Use when someone asks to clone their voice, save it on a Character, or replace or audition a clone. Not for inventing a new voice from a description; use creativeclaw-generate-voiceover.
+description: Guide recording, private upload, cloning, testing, and reuse of a consented personal speaking voice with Cartesia or ElevenLabs. Use when someone asks to clone their voice, save it on a Character, or replace or audition a clone. To sing songs in their own voice, use the singing-voice workflow through creativeclaw-generate-music. Not for inventing a new voice from a description; use creativeclaw-generate-voiceover.
 ---
 
 # Clone your voice
+
+**Singing or songs in their own voice?** A speaking clone never sings. Load the `singing-voice` workflow instead (`get_workflow` with `{ "name": "singing-voice" }`): it records the user singing, clones a separate singing Character (a one-time 750 credits), and makes songs with Mureka V9.5 (30 credits a song).
 
 **What comes out:** A private clone of the user's own voice, or of a speaker who gave explicit permission, saved on a Character and tested with a short audition, ready to speak any later script.
 

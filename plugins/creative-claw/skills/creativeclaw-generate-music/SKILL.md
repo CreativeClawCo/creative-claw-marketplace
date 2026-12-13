@@ -1,11 +1,11 @@
 ---
 name: creativeclaw-generate-music
-description: "Compose songs and instrumentals with Mureka V9.5, background or image-inspired music with Lyria 3.5, or exact-duration music with ElevenLabs. Also remix songs or replace selected lyrics. Use for music, not speech or sound effects."
+description: "Compose songs and instrumentals with Mureka V9.5, background or image-inspired music with Lyria 3.5, or exact-duration music with ElevenLabs. Also songs sung in the user's own voice (Mureka V9.5 with a singing Character), remixes and replaced lyrics. Use for music, not speech or sound effects."
 ---
 
 # Generate Music
 
-**What comes out:** One finished music track as a permanent audio file, from a three-second logo sting to a full-length vocal song: a score, background bed, jingle, theme, instrumental, or a song with the user's lyrics or lyrics the model writes. Also remixes, lyric fixes, stems and new vocals or backing for an existing song.
+**What comes out:** One finished music track as a permanent audio file, from a three-second logo sting to a full-length vocal song: a score, background bed, jingle, theme, instrumental, or a song with the user's lyrics or lyrics the model writes, also sung in the user's own voice. Also remixes, lyric fixes, stems and new vocals or backing for an existing song.
 
 **What it needs:** What the music is for, or its style. Optional: length, lyrics, vocals or instrumental, images or a reference song for the style, the video it goes under, the existing song to change.
 
@@ -19,6 +19,8 @@ description: "Compose songs and instrumentals with Mureka V9.5, background or im
 6. Finish
 
 ## Start here
+
+**A song in the user's own voice?** It is sung by Mureka V9.5 with their singing Character. If they have no singing Character yet, load the `singing-voice` workflow instead (`get_workflow` with `{ "name": "singing-voice" }`): it records and clones their singing voice (a one-time 750 credits), then makes the song (30 credits a song).
 
 Load the instructions for this task before anything else: one call to Creative Claw's `get_workflow` tool with `{ "name": "music" }`. Please make this call every time, even for a small or familiar request, because the tools' settings and limits are easy to get wrong from memory.
 
