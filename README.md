@@ -10,7 +10,7 @@ Creative Claw is an MCP plugin that brings a full AI media studio into Grok Bot,
 
 ## Use it in ChatGPT
 
-ChatGPT has no built-in video generation since OpenAI discontinued Sora. Creative Claw adds it back as a plugin: install it from the [ChatGPT plugin directory](https://chatgpt.com/plugins/creativeclaw), sign in, and ask for what you need in plain language. It renders video with **Seedance 2.5, Gemini Omni, and MiniMax H3 Max**, images with **Nano Banana 2**, and voiceovers with **ElevenLabs or Cartesia**, including a clone of your own voice.
+ChatGPT has no built-in video generation since OpenAI discontinued Sora. Creative Claw adds it back as a plugin: install it from the [ChatGPT plugin directory](https://chatgpt.com/plugins/creativeclaw), sign in, and ask for what you need in plain language. It renders video with **Seedance 2.6, Gemini Omni, and MiniMax H3 Max**, images with **Nano Banana 2**, and voiceovers with **ElevenLabs or Cartesia**, including a clone of your own voice.
 
 What people make with it, with real costs from our published examples:
 
@@ -49,7 +49,7 @@ One connection to Creative Claw's MCP server gives the skills live model discove
 | **Feedback**      | `submit_feedback`                                                                                                   |
 | **Cost and account** | `estimate_generation`, `manage_account`; `get_credits_balance` where the client exposes it                        |
 
-Current image, video, speech, music, and sound-effect models (Nano Banana 2, GPT Image 2.5, Seedream 5 Pro, Seedance 2.5, Gemini Omni, MiniMax H3 Max, ElevenLabs, Cartesia, and more) through one account with pay-as-you-go pricing. The live catalog comes from `list_models`.
+Current image, video, speech, music, and sound-effect models (Nano Banana 2, GPT Image 2.5, Seedream 5 Pro, Seedance 2.6, Gemini Omni, MiniMax H3 Max, ElevenLabs, Cartesia, and more) through one account with pay-as-you-go pricing. The live catalog comes from `list_models`.
 
 ### Skills (Creative Workflows)
 
@@ -77,7 +77,8 @@ Default to **Gemini 3.1 Flash (Nano Banana 2)** for most image generation and ed
 | Model | Creative Claw ID | Best use |
 | --- | --- | --- |
 | Gemini Omni | `video/gemini-omni-flash` | Default general video, native audio, references, and source-video work |
-| Seedance 2.5 | `video/seedance-2.5` | Premium cinematic, longer, reference-rich work; 480p for cheaper previews |
+| Seedance 2.6 | `video/seedance-2.6` | New premium shots, edits and extensions at 720p, 1080p or 4K, 4 to 30 seconds |
+| Seedance 2.5 | `video/seedance-2.5` | Preview a 480p draft and finish that take at 1080p or 4K |
 | MiniMax H3 Max | `video/minimax-h3-max` | Fast cinematic native-audio clips and multimodal references |
 | H3 Max Fast | `video/minimax-h3-max-turbo` | Cheap, fast drafts and iteration |
 
@@ -280,7 +281,7 @@ Pay as you go, no subscription: **$10 buys 1,000 credits**, and new accounts get
 | Image, Nano Banana 2 | 16 ($0.16) |
 | 5-second clip, MiniMax H3 Max Fast (768p) | 40 ($0.40) |
 | 5-second clip, Gemini Omni Flash (720p or 1080p) | 130 ($1.30) |
-| 5-second clip, Seedance 2.5 (720p) | 267 ($2.67) |
+| 5-second clip, Seedance 2.6 (720p, no video input) | 239 reserved ($2.39) |
 | 15-second multi-scene clip, MiniMax H3 Max (768p) | 240 ($2.40) |
 | 10–15 second voiceover, ElevenLabs v3 | 4 ($0.04) |
 
@@ -291,7 +292,7 @@ Current rates: [creativeclaw.co/pricing](https://creativeclaw.co/pricing/). Mode
 ## FAQ
 
 **Can ChatGPT make videos?**
-Not on its own since Sora was discontinued. With the Creative Claw plugin, ChatGPT can generate video with Seedance 2.5, Gemini Omni, and MiniMax H3 Max. A 5-second clip starts at 40 credits ($0.40).
+Not on its own since Sora was discontinued. With the Creative Claw plugin, ChatGPT can generate video with Seedance 2.6, Gemini Omni, and MiniMax H3 Max. A 5-second clip starts at 40 credits ($0.40).
 
 **How much does Creative Claw cost?**
 There is no subscription. $10 buys 1,000 credits, new accounts get 100 free credits, an image costs 16 credits, and a 15-second product ad with voiceover and captions cost 461 credits ($4.61) in our example.

@@ -100,7 +100,8 @@ function createGuidanceResponse(toolName, args) {
     generate_video: {
       recommended_models: {
         "gemini-omni-flash": "Default general video with native audio",
-        "seedance-2.5": "Premium cinematic work with references",
+        "seedance-2.6": "Premium cinematic work with references, edits and extensions at 720p, 1080p or 4K",
+        "seedance-2.5": "480p drafts that can be finished as the same take",
         "minimax-h3-max": "Fast cinematic clips with audio",
       },
       features: [
